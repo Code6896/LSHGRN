@@ -51,7 +51,7 @@ The seven cell types used in the experiments were obtained from five Gene Expres
 | GSE98664 | mESC | Mouse | [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98664) |
 | GSE81682 | mHSC-E, mHSC-GM, and mHSC-L | Mouse | [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81682) |
 
-The processed scRNA-seq datasets and the four benchmark/reference networks are available from [Zenodo](https://doi.org/10.5281/zenodo.3378975).
+The processed scRNA-seq datasets are available from [Zenodo](https://doi.org/10.5281/zenodo.3378975).
 
 ### Recommended directory structure
 
@@ -59,33 +59,18 @@ The processed scRNA-seq datasets and the four benchmark/reference networks are a
 project_root/
 ├── Dataset/
 │   └── Benchmark Dataset/
-│       ├── Lofgof Dataset/
-│       │   └── mESC/
-│       │       ├── TFs+500/
-│       │       └── TFs+1000/
-│       ├── Non-Specific Dataset/
-│       │   └── {hESC,hHEP,mDC,mESC,mHSC-E,mHSC-GM,mHSC-L}/
-│       │       ├── TFs+500/
-│       │       └── TFs+1000/
-│       ├── Specific Dataset/
-│       │   └── {hESC,hHEP,mDC,mESC,mHSC-E,mHSC-GM,mHSC-L}/
-│       │       ├── TFs+500/
-│       │       └── TFs+1000/
-│       └── STRING Dataset/
+│       └── Specific Dataset/
 │           └── {hESC,hHEP,mDC,mESC,mHSC-E,mHSC-GM,mHSC-L}/
 │               ├── TFs+500/
 │               └── TFs+1000/
-├── Lofgof/
-├── Non-Specific/
-├── Specific/
-└── STRING/
+└── Specific/
     └── <cell_type> <scale>/
         ├── Train_set.csv
         ├── Validation_set.csv
         └── Test_set.csv
 ```
 
-Each `TFs+500` or `TFs+1000` directory under `Benchmark Dataset` should contain `BL--ExpressionData.csv`, `BL--network.csv`, `Label.csv`, `Target.csv`, and `TF.csv`. The LOF/GOF benchmark is available only for mESC in the benchmark collection, which results in 44 rather than 56 experimental settings.
+Each `TFs+500` or `TFs+1000` directory under `Benchmark Dataset` should contain `BL--ExpressionData.csv`, `BL--network.csv`, `Label.csv`, `Target.csv`, and `TF.csv`.
 
 ## Pretrained Models and Semantic Embeddings
 
